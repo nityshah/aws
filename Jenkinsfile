@@ -1,5 +1,5 @@
 pipeline {
-    agent any
+    agent slaveNode
     parameters {
         choice(name: 'DEPLOY_TARGET', choices: ['NONE' , 'STAGE', 'PROD'], description: 'Deployment Target')
     }
